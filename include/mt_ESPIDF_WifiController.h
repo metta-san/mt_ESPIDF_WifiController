@@ -1,6 +1,6 @@
 
-#ifndef WIFI_CONTROLLER_H
-#define WIFI_CONTROLLER_H
+#ifndef MT_ESPIDF_WifiCONTROLLER_H
+#define MT_ESPIDF_WifiCONTROLLER_H
 
 #include <string.h>
 
